@@ -1,1 +1,80 @@
-IyBQaWthY2h1IOmdtuWcuiDCtyBXZWIg5ryP5rSe5a6e6Le1CgrjgIrnvZHnu5zlronlhajlt6XnqIvorqTnn6Xlrp7ot7XjgIvor77nqIvlrp7ot7XvvJrlnKjmnKzlnLDnprvnur/njq/looPph4zvvIznlKjlvIDmupDpnbblnLogUGlrYWNodSDlpI3njrAgMTYg57uE5bi46KeBIFdlYiDmvI/mtJ7vvIzlhbEgNDUg6aG55a6e6aqM5YaF5a6577yM5bm26YCQ6aG557uZ5Ye66Ziy5oqk5pa55qGI44CCCgojIyDlrp7pqoznjq/looMKCnwg6aG5IHwg5YaF5a65IHwKfCAtLS0gfCAtLS0gfAp8IOezu+e7nyB8IFdpbmRvd3MgMTEgKyBQSFBTdHVkee+8iEFwYWNoZSArIE15U1FMIDUuNyArIFBIUCA1LjTvvIkgfAp8IOmdtuWcuiB8IFBpa2FjaHUgfAp8IOW3peWFtyB8IFlha2l077yI5oqT5YyFIC8gV2ViIEZ1enplciAvIOivt+axgumHjeaUvu+8ieOAgUVkZ2UgLyBGaXJlZm9444CBVHNoYXJrIC8gdGNwZHVtcCB8Cnwg6IyD5Zu0IHwg5pys5Zyw5Zue546vIGAxMjcuMC4wLjFgIOe6r+emu+e6v++8jOaXoOS7u+S9leWklumDqOebruaghyB8CgojIyDlrp7pqozmuIXljZUKCnwgIyB8IOa8j+a0nuexu+WeiyB8IOWGheWuueaVsCB8IOWFs+mUrueCuSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCDkuIAgfCDpnbblnLrlronoo4XkuI7ov57pgJrmgKcgfCAyIHwgODAg56uv5Y+j6KKr5Y2g55So5a+86Ie0IEFwYWNoZSDlkK/liqjlpLHotKXnmoTmjpLpmpwgfAp8IOS6jCB8IOaatOWKm+egtOinoyB8IDQgfCDooajljZXniIbnoLTjgIHpqozor4HnoIHnu5Xov4fjgIHlrqLmiLfnq6/moKHpqoznu5Xov4cgfAp8IOS4iSB8IFhTUyDot6jnq5nohJrmnKwgfCAxMCB8IOWPjeWwhOWeiyAvIOWtmOWCqOWeiyAvIERPTSDlnosgLyDov4fmu6Tnu5Xov4cgLyBocmVmIOi+k+WHuiB8Cnwg5ZubIHwgQ1NSRiB8IDIgfCBHRVQg5Z6L5LiOIFBPU1Qg5Z6L5Lyq6YCgIHwKfCDkupQgfCBTUUwg5rOo5YWlIHwgMTAgfCDmlbDlrZflnovjgIHlrZfnrKblnovjgIHnm7Lms6jjgIHlrr3lrZfoioLjgIHmiqXplJnms6jlhaUgfAp8IOWFrSB8IFJDRSB8IDIgfCDov5znqIvlkb3ku6TmiafooYzjgIFQSFAg5Luj56CB5omn6KGMIHwKfCDkuIMgfCDmlofku7bljIXlkKsgfCAyIHwg5pys5Zyw5YyF5ZCr44CB6L+c56iL5YyF5ZCrIHwKfCDlhasgfCDmlofku7bkuIrkvKAgfCAxIHwg5YmN56uv5qCh6aqM57uV6L+H5LiO6Kej5p6Q57uV6L+HIHwKfCDkuZ0gfCDmlofku7bkuIvovb0gfCAzIHwg6Lev5b6E5Y+v5o6n5a+86Ie05Lu75oSP5paH5Lu25LiL6L29IHwKfCDljYEgfCDotormnYMgfCAyIHwg5rC05bmz6LaK5p2D44CB5Z6C55u06LaK5p2DIHwKfCDljYHkuIAgfCDnm67lvZXpgY3ljoYgfCAxIHwg6Lev5b6E6KeE6IyD5YyW57y65aSxIHwKfCDljYHkuowgfCDmlY/mhJ/kv6Hmga/ms4TpnLIgfCAxIHwg5rqQ56CBIC8g5aSH5Lu95paH5Lu25pq06ZyyIHwKfCDljYHkuIkgfCDlj43luo/liJfljJYgfCAxIHwg6a2U5pyv5pa55rOV6ZO+6LevIHwKfCDljYHlm5sgfCBYWEUgfCAxIHwg5aSW6YOo5a6e5L2T6K+75Y+W5pys5Zyw5paH5Lu2IHwKfCDljYHkupQgfCBVUkwg6YeN5a6a5ZCRIHwgMSB8IOi3s+i9rOWPguaVsOacquagoemqjCB8Cnwg5Y2B5YWtIHwgU1NSRiB8IDIgfCDlhoXnvZHmjqLmtYvkuI7ljY/orq7mu6XnlKggfAoKIyMg6K6w5b2V5pa55rOVCgrmr4/pobnlrp7pqozmjInlkIzkuIDlpZfmtYHnqIvlhpnvvJoqKuWPkeeOsOWFpeWPoyDihpIg56Gu6K6k5Y+C5pWwIOKGkiDmjqfliLblj5jph48g4oaSIOmqjOivgeW9seWTjSDihpIg5o+Q5Ye65L+u5aSNKirjgIIKCuWFiOeUqCBZYWtpdCDmipPljIXnnIvmuIXor7fmsYLnu5PmnoTvvIzlm7rlrprpmaTnm67moIflj4LmlbDlpJbnmoTmiYDmnInlj5jph4/lgZrlr7nmr5Tpqozor4HvvIzpgb/lhY3igJzmlLnkuobkuInkuKrlnLDmlrnjgIHnu5Pmnpzlj5jkuobjgIHkuI3nn6XpgZPmmK/osIHpgKDmiJDnmoTigJ3vvJvkv67lpI3lu7rorq7okL3liLDlj4LmlbDljJbmn6Xor6LjgIHovpPlh7rnvJbnoIHjgIHnmb3lkI3ljZXmoKHpqozjgIHot6/lvoTop4TojIPljJbov5nlh6Dnsbvlj6/miafooYznmoTmlLnliqjkuIrjgIIKCiMjIOWujOaVtOaKpeWRigoK5a6M5pW05oql5ZGK5ZCrIDIxNiDlvKDmk43kvZzmiKrlm77kuI4gOCDku73lrp7ot7Xml6Xlv5fvvIjnuqYgMjIuOCBNQiAvIDE5LjYgTULvvInvvJoKCi0g5a6e6Le15oql5ZGK77yaW2NvdXJzZS13b3JrLXB1YmxpYyAvIOe9kee7nOWuieWFqOWunui3teaKpeWRii5kb2N4XShodHRwczovL2dpdGh1Yi5jb20vbW9zdGhhbnNvbWVib3kvY291cnNlLXdvcmstcHVibGljL2Jsb2IvbWFpbi8yMDI2JUU2JTk4JUE1JUU1JUE0JThGJUU4JUFGJUJFJUU3JUE4JThCJUU0JUJEJTlDJUU0JUI4JTlBLyVFNyVCRCU5MSVFNyVCQiU5QyVFNSVBRSU4OSVFNSU4NSVBOCVFNSVBRSU5RSVFOCVCNyVCNS8lRTclQkQlOTElRTUlQUUlODkyNDElRTUlQUUlOUUlRTglQjclQjUlRTYlOTclQTUlRTUlQkYlOTcvJUU3JUJEJTkxJUU3JUJCJTlDJUU1JUFFJTg5JUU1JTg1JUE4JUU1JUFFJTlFJUU4JUI3JUI1JUU2JThBJUE1JUU1JTkxJThBLmRvY3gpCi0g5a6e6Le15pel5b+X77yaW2NvdXJzZS13b3JrLXB1YmxpYyAvIOe9keWuiTI0MeWunui3teaXpeW/l10oaHR0cHM6Ly9naXRodWIuY29tL21vc3RoYW5zb21lYm95L2NvdXJzZS13b3JrLXB1YmxpYy90cmVlL21haW4vMjAyNiVFNiU5OCVBNSVFNSVBNCU4RiVFOCVBRiVCRSVFNyVBOCU4QiVFNCVCRCU5QyVFNCVCOCU5QS8lRTclQkQlOTElRTclQkIlOUMlRTUlQUUlODklRTUlODUlQTglRTUlQUUlOUUlRTglQjclQjUvJUU3JUJEJTkxJUU1JUFFJTg5MjQxJUU1JUFFJTlFJUU4JUI3JUI1JUU2JTk3JUE1JUU1JUJGJTk3KQoKIyMg5aSN546w5q2l6aqkCgoxLiDlronoo4UgUEhQU3R1ZHnvvIzmioogUGlrYWNodSDmupDnoIHmlL7lhaXnq5nngrnmoLnnm67lvZXvvIzliJ3lp4vljJYgYHBpa2FjaHVgIOaVsOaNruW6k+W5tuaUuSBgaW5jL2NvbmZpZy5pbmMucGhwYCDov57mjqXphY3nva7jgIIKMi4g56Gu6K6kIEFwYWNoZSA4MCDnq6/lj6PmsqHooqvov4Xpm7fjgIHnvZHnm5jnrYnlkI7lj7DnqIvluo/ljaDnlKjjgIIKMy4g55SoIFlha2l0IOaIliBCdXJwIOmFjee9riBgMTI3LjAuMC4xYCDku6PnkIbmipPljIXvvIzmjInmiqXlkYrmraXpqqTpgJDpobnlpI3njrDjgIIKCj4g5pys5LuT5bqT5LuF5Li65pys5Zyw56a757q/6Z225Zy655qE5a2m5Lmg6K6w5b2V44CC5a+55pyq5o6I5p2D57O757uf6L+b6KGM5ryP5rSe5rWL6K+V5bGe5LqO6L+d5rOV6KGM5Li677yM6K+35Yu/5bCG5pys5paH5qGj5Lit55qE5pa55rOV55So5LqO5Lu75L2V55yf5a6e55uu5qCH44CCCg==
+# Pikachu 靶场 · Web 漏洞实践
+
+《网络安全工程认知实践》课程实践：在本地离线环境里，用开源靶场 **Pikachu** 复现 16 组常见 Web 漏洞，共 45 项实验内容，逐项记录复现过程并给出可落地的防护方案。
+
+| 漏洞类型 | 实验内容 | 操作截图 | 实践日志 |
+| :---: | :---: | :---: | :---: |
+| 16 组 | 45 项 | 216 张 | 8 份 |
+
+## 实验环境
+
+| 项 | 内容 |
+| --- | --- |
+| 系统 | Windows 11 + PHPStudy（Apache + MySQL 5.7 + PHP 5.4） |
+| 靶场 | Pikachu |
+| 工具 | Yakit（抓包 / Web Fuzzer / 请求重放）、Edge / Firefox、Tshark / tcpdump |
+| 范围 | 本地回环 `127.0.0.1` 纯离线，无任何外部目标 |
+
+## 实验清单
+
+| # | 漏洞类型 | 内容数 | 关键点 |
+| --- | --- | --- | --- |
+| 一 | 靶场安装与连通性 | 2 | 80 端口被占用导致 Apache 启动失败的排障 |
+| 二 | 暴力破解 | 4 | 表单爆破、验证码绕过、客户端校验绕过 |
+| 三 | XSS 跨站脚本 | 10 | 反射型 / 存储型 / DOM 型 / 过滤绕过 / href 输出 |
+| 四 | CSRF | 2 | GET 型与 POST 型伪造 |
+| 五 | SQL 注入 | 10 | 数字型、字符型、盲注、宽字节、报错注入 |
+| 六 | RCE | 2 | 远程命令执行、PHP 代码执行 |
+| 七 | 文件包含 | 2 | 本地包含、远程包含 |
+| 八 | 文件上传 | 1 | 前端校验绕过与解析绕过 |
+| 九 | 文件下载 | 3 | 路径可控导致任意文件下载 |
+| 十 | 越权 | 2 | 水平越权、垂直越权 |
+| 十一 | 目录遍历 | 1 | 路径规范化缺失 |
+| 十二 | 敏感信息泄露 | 1 | 源码 / 备份文件暴露 |
+| 十三 | 反序列化 | 1 | 魔术方法链路 |
+| 十四 | XXE | 1 | 外部实体读取本地文件 |
+| 十五 | URL 重定向 | 1 | 跳转参数未校验 |
+| 十六 | SSRF | 2 | 内网探测与协议滥用 |
+
+## 防护要点速查
+
+| 漏洞类型 | 问题根因 | 修复方向 |
+| --- | --- | --- |
+| SQL 注入 | 用户输入被拼接进 SQL 语句 | 参数化查询 / 预编译语句，禁止拼接 |
+| XSS | 输出未按上下文做编码 | HTML 实体编码 + CSP + Cookie HttpOnly |
+| CSRF | 请求无法证明来自本人页面 | CSRF Token + SameSite Cookie + Referer 校验 |
+| 文件上传 | 只在前端校验扩展名 | 服务端白名单 + 随机重命名 + 上传目录禁止脚本解析 |
+| 文件包含 / 下载 | 文件路径由用户参数直接拼接 | 白名单映射文件 ID，过滤 `..` 与绝对路径 |
+| 越权 | 权限判断只做在前端 / 只校验登录态 | 服务端逐请求鉴权，按资源归属校验 |
+| 反序列化 | 不可信数据直接进入反序列化函数 | 禁用不可信输入反序列化，白名单类或改用 JSON |
+| XXE | XML 解析器默认允许外部实体 | 禁用 DTD 与外部实体解析 |
+| SSRF | 请求地址完全由用户控制 | 协议与主机白名单，拦截内网网段与元数据地址 |
+| URL 重定向 | 跳转参数未做校验 | 只允许站内相对路径或固定映射 |
+| 暴力破解 | 无失败次数限制与验证码 | 登录限速、验证码、账号锁定、强口令策略 |
+| 敏感信息泄露 | 调试信息、备份文件公网可访问 | 关闭调试模式，Web 服务器屏蔽 `.bak` / `.git` 等后缀 |
+| 目录遍历 | 路径规范化缺失 | 规范化后校验仍位于站点根目录内 |
+
+## 记录方法
+
+每项实验按同一套流程写：**发现入口 → 确认参数 → 控制变量 → 验证影响 → 提出修复**。
+
+先用 Yakit 抓包看清请求结构，固定除目标参数外的所有变量做对比验证，避免“改了三个地方、结果变了、不知道是谁造成的”；修复建议落到参数化查询、输出编码、白名单校验、路径规范化这几类可执行的改动上。
+
+## 完整报告
+
+本仓库只保留索引与结论，靶场复现过程、抓包截图与逐项防护分析在课程归档仓：
+
+- [网络安全实践报告.docx](https://github.com/mosthansomeboy/course-work-public/blob/main/2026%E6%98%A5%E5%A4%8F%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%AE%9E%E8%B7%B5/%E7%BD%91%E5%AE%89241%E5%AE%9E%E8%B7%B5%E6%97%A5%E5%BF%97/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%AE%9E%E8%B7%B5%E6%8A%A5%E5%91%8A.docx) — 完整报告，含 216 张操作截图（约 22 MB）
+- [网络安全实践日志.docx](https://github.com/mosthansomeboy/course-work-public/blob/main/2026%E6%98%A5%E5%A4%8F%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%AE%9E%E8%B7%B5/%E7%BD%91%E5%AE%89241%E5%AE%9E%E8%B7%B5%E6%97%A5%E5%BF%97/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%AE%9E%E8%B7%B5%E6%97%A5%E5%BF%97.docx) — 8 份实践日志（约 19 MB）
+- [课程归档目录](https://github.com/mosthansomeboy/course-work-public/tree/main/2026%E6%98%A5%E5%A4%8F%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%AE%9E%E8%B7%B5) — 含实践时间线与环境说明
+
+## 复现步骤
+
+1. 安装 PHPStudy，把 Pikachu 源码放入站点根目录，初始化 `pikachu` 数据库并改 `inc/config.inc.php` 连接配置。
+2. 确认 Apache 80 端口没被迅雷、网盘等后台程序占用。
+3. 用 Yakit 或 Burp 配置 `127.0.0.1` 代理抓包，按报告步骤逐项复现。
+
+## 说明
+
+- 所有实验在本地回环 `127.0.0.1` 离线完成，未对任何外部目标发起测试
+- 本仓库仅为本地离线靶场的学习记录。对未授权系统进行漏洞测试属于违法行为，请勿将本文档中的方法用于任何真实目标
